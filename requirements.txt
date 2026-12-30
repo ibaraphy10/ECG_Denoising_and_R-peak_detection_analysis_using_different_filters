@@ -1,5 +1,5 @@
 streamlit
-wfdb
+wfdb[cloud]
 numpy
 pandas
 matplotlib
